@@ -1,0 +1,16 @@
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.Form1.resources
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.csproj.GenerateResource.cache
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.AssemblyInfoInputs.cache
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.AssemblyInfo.cs
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.csproj.CoreCompileInputs.cache
+C:\Users\romax\source\repos\lab20\lab20\bin\Debug\net10.0-windows\lab20.exe
+C:\Users\romax\source\repos\lab20\lab20\bin\Debug\net10.0-windows\lab20.deps.json
+C:\Users\romax\source\repos\lab20\lab20\bin\Debug\net10.0-windows\lab20.runtimeconfig.json
+C:\Users\romax\source\repos\lab20\lab20\bin\Debug\net10.0-windows\lab20.dll
+C:\Users\romax\source\repos\lab20\lab20\bin\Debug\net10.0-windows\lab20.pdb
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.dll
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\refint\lab20.dll
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.pdb
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\lab20.genruntimeconfig.cache
+C:\Users\romax\source\repos\lab20\lab20\obj\Debug\net10.0-windows\ref\lab20.dll
